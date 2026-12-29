@@ -5,7 +5,7 @@ Bremen, Germany · [LinkedIn](https://www.linkedin.com/in/ibrahim-keskin-04)
 
 I build APIs and connect business systems with C# and .NET. In more than 12 years as a developer, I’ve integrated patient portals with hospital systems, modernized payment services and built ERP software. I’ve also led development teams in healthcare.
 
-My core stack is C#, ASP.NET Core, SQL Server, AWS and Azure.
+My core stack is C#, ASP.NET Core, SQL Server, JavaScript, AWS and Azure.
 
 ## Selected projects
 
